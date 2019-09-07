@@ -52,8 +52,10 @@ Contacts Screen from Home Screen:
 Call, Write and Visit are fully functional. Find was left empty due to time constraints   
 
 Metrobus Screen from Home Screen:   
-_Opens into Firefox_
+_Opens into Firefox_   
 ![MetroBus](https://github.com/Nebuloce/images/blob/master/MetroBus.jpg)
+
+
 
 
 
