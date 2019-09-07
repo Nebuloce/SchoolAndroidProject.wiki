@@ -27,10 +27,10 @@ With Event:
 
 Add Event from Calendar Screen:   
 Add button:   
-https://github.com/Nebuloce/images/blob/master/CalendarAddScreen.jpg   
+![CalendarAddScreen](https://github.com/Nebuloce/images/blob/master/CalendarAddScreen.jpg)   
 
 Add event details:   
-https://github.com/Nebuloce/images/blob/master/CalendarAddDetailScreen.jpg   
+![CalendarAddDetailScreen](https://github.com/Nebuloce/images/blob/master/CalendarAddDetailScreen.jpg)   
 
 Schedule Screen from Home Screen:   
 ![GetScheduleScreen](https://github.com/Nebuloce/images/blob/master/GetScheduleScreen.jpg)   
@@ -52,7 +52,7 @@ Contacts Screen from Home Screen:
 Call, Write and Visit are fully functional. Find was left empty due to time constraints   
 
 Metrobus Screen from Home Screen:   
-_Opens into Firefox   _
+_Opens into Firefox_
 ![MetroBus](https://github.com/Nebuloce/images/blob/master/MetroBus.jpg)
 
 
